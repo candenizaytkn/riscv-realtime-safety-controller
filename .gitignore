@@ -1,0 +1,6 @@
+sim/obj/
+sim/*.log
+sim/*.hex
+proj/
+IP/
+*.jou
